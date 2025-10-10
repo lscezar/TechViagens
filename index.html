@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech viagens - Sua Viagem Começa Aqui</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="#" class="logo">Tech viagens.</a>
+            <ul class="nav-menu">
+                <li><a href="#destinos">Ofertas</a></li>
+                <li><a href="#">Minhas Viagens</a></li>
+                <li><a href="#" class="btn-login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="hero-content">
+                <h1>Encontre a sua próxima viagem dos sonhos</h1>
+                <p>Busque, compare e compre passagens aéreas com os melhores preços.</p>
+            </div>
+            
+            <div class="flight-search-form">
+                <form id="search-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <i class="fa-solid fa-plane-departure"></i>
+                            <input type="text" id="origin" placeholder="Saindo de..." required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fa-solid fa-plane-arrival"></i>
+                            <input type="text" id="destination" placeholder="Indo para..." required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="departure-date">Ida</label>
+                            <input type="date" id="departure-date" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="return-date">Volta</label>
+                            <input type="date" id="return-date">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                         <div class="input-group">
+                            <i class="fa-solid fa-user-group"></i>
+                            <select id="passengers">
+                                <option value="1">1 Passageiro</option>
+                                <option value="2">2 Passageiros</option>
+                                <option value="3">3 Passageiros</option>
+                                <option value="4">4+ Passageiros</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-action">
+                            <i class="fa-solid fa-magnifying-glass"></i> Buscar Voos
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="destinos" class="destinations-section">
+            <h2>Nossos destinos em destaque</h2>
+            <div id="destinations-grid" class="destinations-grid"></div>
+        </section>
+        
+        <div id="search-results"></div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>Tech Viagens &copy; 2025 - Todos os direitos reservados.</p>
+        <p>Contato: (22) 99999-8888 | contato@techviagens.com.br</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
