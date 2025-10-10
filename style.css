@@ -21,7 +21,8 @@ body {
     line-height: 1.6;
 }
 
-.main-header {
+/* --- Cabeçalho e Navegação --- */
+.cabecalho-principal {
     background-color: var(--light-color);
     box-shadow: var(--shadow);
     padding: 0 5%;
@@ -30,7 +31,7 @@ body {
     z-index: 1000;
 }
 
-.navbar {
+.barra-navegacao {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -44,25 +45,25 @@ body {
     text-decoration: none;
 }
 
-.nav-menu {
+.menu-navegacao {
     list-style: none;
     display: flex;
     align-items: center;
     gap: 25px;
 }
 
-.nav-menu a {
+.menu-navegacao a {
     color: var(--dark-color);
     text-decoration: none;
     font-weight: 500;
     transition: color 0.3s ease;
 }
 
-.nav-menu a:hover {
+.menu-navegacao a:hover {
     color: var(--secondary-color);
 }
 
-.btn-login {
+.btn-entrar {
     background-color: var(--primary-color);
     color: var(--light-color);
     padding: 8px 20px;
@@ -70,24 +71,25 @@ body {
     transition: background-color 0.3s ease;
 }
 
-.btn-login:hover {
+.btn-entrar:hover {
     background-color: #003d73;
     color: var(--light-color);
 }
 
-.hero-banner {
+/* --- Banner Principal e Formulário --- */
+.banner-principal {
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1529074963764-98f45c47344b?q=80&w=1486&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
     color: var(--light-color);
     text-align: center;
     padding: 80px 20px;
 }
 
-.hero-content h1 {
+.conteudo-principal h1 {
     font-size: 2.8rem;
     margin-bottom: 10px;
 }
 
-.flight-search-form {
+.formulario-busca-voo {
     background: rgba(255, 255, 255, 0.9);
     max-width: 900px;
     margin: 30px auto 0;
@@ -96,19 +98,19 @@ body {
     box-shadow: var(--shadow);
 }
 
-#search-form {
+#form-busca {
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-.form-row {
+.form-linha {
     display: flex;
     gap: 15px;
     flex-wrap: wrap;
 }
 
-.input-group {
+.grupo-input {
     flex: 1;
     display: flex;
     align-items: center;
@@ -118,13 +120,13 @@ body {
     padding: 0 10px;
 }
 
-.input-group i {
+.grupo-input i {
     color: #999;
     margin-right: 10px;
 }
 
-.input-group input,
-.input-group select {
+.grupo-input input,
+.grupo-input select {
     border: none;
     outline: none;
     width: 100%;
@@ -133,13 +135,13 @@ body {
     background: transparent;
 }
 
-.input-group label {
+.grupo-input label {
     font-size: 0.8rem;
     color: #666;
     margin-right: 5px;
 }
 
-.btn-action {
+.btn-acao {
     background: var(--secondary-color);
     color: var(--light-color);
     border: none;
@@ -153,28 +155,30 @@ body {
     text-align: center;
 }
 
-.btn-action:hover {
-    background: #fc814a;
+.btn-acao:hover {
+    background: #e36a34; /* Cor um pouco mais escura para o hover */
 }
 
-.destinations-section {
+/* --- Seção de Destinos --- */
+.secao-destinos {
     padding: 60px 5%;
     text-align: center;
 }
 
-.destinations-section h2 {
+.secao-destinos h2 {
     font-size: 2.2rem;
     margin-bottom: 40px;
     color: var(--primary-color);
 }
 
-.destinations-grid {
+.grid-destinos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 25px;
 }
 
-.destination-card {
+/* --- Cartões de Destino (gerados via JS) --- */
+.cartao-destino {
     background: var(--light-color);
     border-radius: 10px;
     box-shadow: var(--shadow);
@@ -183,32 +187,32 @@ body {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.destination-card:hover {
+.cartao-destino:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-.destination-card img {
+.cartao-destino img {
     width: 100%;
     height: 180px;
     object-fit: cover;
 }
 
-.card-content {
+.cartao-conteudo {
     padding: 20px;
 }
 
-.card-content h3 {
+.cartao-conteudo h3 {
     font-size: 1.5rem;
     margin-bottom: 5px;
 }
 
-.card-content p {
+.cartao-conteudo p {
     color: #666;
     margin-bottom: 15px;
 }
 
-.btn-card {
+.btn-cartao {
     display: inline-block;
     background: var(--primary-color);
     color: var(--light-color);
@@ -218,11 +222,12 @@ body {
     transition: background-color 0.3s ease;
 }
 
-.btn-card:hover {
-    background-color: #090c9b;
+.btn-cartao:hover {
+    background-color: #003d73;
 }
 
-.main-footer {
+/* --- Rodapé e Resultados --- */
+.rodape-principal {
     background: var(--primary-color);
     color: var(--light-color);
     text-align: center;
@@ -230,23 +235,24 @@ body {
     margin-top: 40px;
 }
 
-#search-results {
+#resultados-busca {
     text-align: center;
     padding: 20px;
     font-size: 1.2rem;
     font-weight: 500;
 }
 
+/* --- Responsividade --- */
 @media (max-width: 768px) {
-    .nav-menu {
+    .menu-navegacao {
         display: none;
     }
 
-    .hero-content h1 {
+    .conteudo-principal h1 {
         font-size: 2rem;
     }
 
-    .form-row {
+    .form-linha {
         flex-direction: column;
     }
 }

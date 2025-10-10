@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tech viagens - Sua Viagem Começa Aqui</title>
+    <title>Tech Viagens - Sua Viagem Começa Aqui</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,57 +15,57 @@
 </head>
 <body>
 
-    <header class="main-header">
-        <nav class="navbar">
-            <a href="#" class="logo">Tech viagens.</a>
-            <ul class="nav-menu">
+    <header class="cabecalho-principal">
+        <nav class="barra-navegacao">
+            <a href="#" class="logo">Tech Viagens</a>
+            <ul class="menu-navegacao">
                 <li><a href="#destinos">Ofertas</a></li>
                 <li><a href="#">Minhas Viagens</a></li>
-                <li><a href="#" class="btn-login">Login</a></li>
+                <li><a href="#" class="btn-entrar">Login</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="hero-banner">
-            <div class="hero-content">
+        <section class="banner-principal">
+            <div class="conteudo-principal">
                 <h1>Encontre a sua próxima viagem dos sonhos</h1>
                 <p>Busque, compare e compre passagens aéreas com os melhores preços.</p>
             </div>
             
-            <div class="flight-search-form">
-                <form id="search-form">
-                    <div class="form-row">
-                        <div class="input-group">
+            <div class="formulario-busca-voo">
+                <form id="form-busca">
+                    <div class="form-linha">
+                        <div class="grupo-input">
                             <i class="fa-solid fa-plane-departure"></i>
-                            <input type="text" id="origin" placeholder="Saindo de..." required>
+                            <input type="text" id="origem" placeholder="Saindo de..." required>
                         </div>
-                        <div class="input-group">
+                        <div class="grupo-input">
                             <i class="fa-solid fa-plane-arrival"></i>
-                            <input type="text" id="destination" placeholder="Indo para..." required>
+                            <input type="text" id="destino" placeholder="Indo para..." required>
                         </div>
                     </div>
-                    <div class="form-row">
-                        <div class="input-group">
-                            <label for="departure-date">Ida</label>
-                            <input type="date" id="departure-date" required>
+                    <div class="form-linha">
+                        <div class="grupo-input">
+                            <label for="data-ida">Ida</label>
+                            <input type="date" id="data-ida" required>
                         </div>
-                        <div class="input-group">
-                            <label for="return-date">Volta</label>
-                            <input type="date" id="return-date">
+                        <div class="grupo-input">
+                            <label for="data-volta">Volta</label>
+                            <input type="date" id="data-volta">
                         </div>
                     </div>
-                    <div class="form-row">
-                         <div class="input-group">
+                    <div class="form-linha">
+                         <div class="grupo-input">
                             <i class="fa-solid fa-user-group"></i>
-                            <select id="passengers">
+                            <select id="passageiros">
                                 <option value="1">1 Passageiro</option>
                                 <option value="2">2 Passageiros</option>
                                 <option value="3">3 Passageiros</option>
                                 <option value="4">4+ Passageiros</option>
                             </select>
                         </div>
-                        <button type="submit" class="btn-action">
+                        <button type="submit" class="btn-acao">
                             <i class="fa-solid fa-magnifying-glass"></i> Buscar Voos
                         </button>
                     </div>
@@ -73,16 +73,16 @@
             </div>
         </section>
 
-        <section id="destinos" class="destinations-section">
+        <section id="destinos" class="secao-destinos">
             <h2>Nossos destinos em destaque</h2>
-            <div id="destinations-grid" class="destinations-grid"></div>
+            <div id="grid-destinos" class="grid-destinos"></div>
         </section>
         
-        <div id="search-results"></div>
+        <div id="resultados-busca"></div>
 
     </main>
 
-    <footer class="main-footer">
+    <footer class="rodape-principal">
         <p>Tech Viagens &copy; 2025 - Todos os direitos reservados.</p>
         <p>Contato: (22) 99999-8888 | contato@techviagens.com.br</p>
     </footer>
